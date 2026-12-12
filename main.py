@@ -1,3 +1,5 @@
+"""Entry: agents generate screens, but lived experience picks the key button."""
+
 import os
 
 ENTRY = (
